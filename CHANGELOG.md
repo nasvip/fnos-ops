@@ -26,7 +26,9 @@
 - [RULES-08] 固化排障铁律：五步顺序（看现状→查一手资料→查镜像内部→改配置优先→最后才重编译）、证据标准、禁止动作、容器在跑≠服务可用、结构性 diff、不把巧合写成因果、结论必须沉淀。 · 老板批评过「直接打补丁改镜像」
 - [INVENTORY-01/02/03] 建立机器生成台账：容器 41 个（38 运行）、端口映射 34 项、PostgreSQL 27 库 / MariaDB 18 业务库。 · **台账禁止手写**，一律脚本从实机生成
 
-### 同日完成的清理（不涉规矩，记录备查）
+### 同日完成的清理与新增（不涉规矩，记录备查）
+
+- **新增项目 HiDNS**（`/vol1/1000/Docker/HiDNS`，端口 `18731`，镜像 `hidns:2.4.0-frozen`，SQLite 单文件）—— 文件与镜像就绪，**待老板手动启动**。上游 `HiPM-Tech/HiDNS` 与本机 `:8081` 的彩虹 dnsmgr（netcccyun，PHP）是**同名不同源的两个项目**，数据不可互迁；约定解析自动切换与证书仍留在彩虹版，HiDNS 只做域名资产/WHOIS/续费视角，避免双写同一批主记录。
 
 - 删除 9 个陈旧 TradingAgents 系镜像 + `/vol1/1000/Docker/TradingAgents-AShare` 空壳目录，释放镜像空间 10.6 GB；数据备份留 `/vol1/1000/Backup/TradingAgents-AShare-20261130.tar.gz`。
 - AiGoofishMonitor 启用 Bark 通道（`BARK_URL` 入 `.env`），并修复其面板「通知设置」保存 500（`.env` 只读挂载）；compose 顶层 `name` 对齐现网 project `ai-goofish-monitor`。
