@@ -81,6 +81,12 @@
   ]
  },
  {
+  "name": "HiDNS",
+  "image": "hidns:2.4.0-frozen",
+  "status": "Exited (0)",
+  "host_ports": []
+ },
+ {
   "name": "hindsight",
   "image": "ghcr.nju.edu.cn/vectorize-io/hindsight:latest",
   "status": "Up",

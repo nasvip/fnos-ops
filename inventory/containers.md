@@ -2,15 +2,15 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-01 12:33 · 宿主机：fnOS
+> 生成时间：2026-12-02 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 41 |
+| 容器总数 | 42 |
 | 运行中 | 38 |
-| 已停止 | 3 |
+| 已停止 | 4 |
 
 ## 明细
 
@@ -27,6 +27,7 @@
 | `gitea` | `gitea/gitea:latest` | Up | 3332, 3333 |
 | `gitea-actions-runner` | `gitea/act_runner:latest` | Up | — |
 | `Halo` | `registry.fit2cloud.com/halo/halo-pro:2.26` | Up (healthy) | 8090 |
+| `HiDNS` | `hidns:2.4.0-frozen` | Exited (0) | — |
 | `hindsight` | `ghcr.nju.edu.cn/vectorize-io/hindsight:latest` | Up | 38888, 39999 |
 | `InfiniteCanvas` | `ghcr.io/tigerowo/infinite-canvas:latest` | Up | 64321 |
 | `insprira` | `ghcr.io/coracoo/insprira:latest` | Up | 8899 |
@@ -60,4 +61,4 @@
 
 ---
 
-最后更新：2026-12-01（脚本生成）
+最后更新：2026-12-02（脚本生成）
