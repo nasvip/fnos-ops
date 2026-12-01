@@ -1,16 +1,16 @@
 # 台账 · 数据服务
 
 > 编号：`INVENTORY-03` · **密码不落库**，一律查对应容器 env 或项目 `.env`
-> 生成时间：2026-12-01 12:24
+> 生成时间：2026-12-01 12:33
 
 ## 实例一览
 
-| 服务 | 宿主地址 | 容器内地址 | 容器名 | 版本 |
-|---|---|---|---|---|
-| PostgreSQL | `10.0.0.8:55432` | `postgres-db:5432` | `postgres` | 见 `docker exec postgres postgres --version` |
-| MariaDB | `10.0.0.8:3306` | `mariadb:3306` | `mariadb` | — |
-| Redis | `10.0.0.8:6379` | `redis2:6379` | `redis2` | 8.12 |
-| MongoDB | `10.0.0.8:27017` | `mongodb:27017` | `mongodb` | 8.2.12 |
+| 服务 | 宿主地址 | 容器内地址 | 容器名 |
+|---|---|---|---|
+| PostgreSQL | `10.0.0.8:55432` | `postgres-db:5432` | `postgres` |
+| MariaDB | `10.0.0.8:3306` | `mariadb:3306` | `mariadb` |
+| Redis | `10.0.0.8:6379` | `redis2:6379` | `redis2` |
+| MongoDB | `10.0.0.8:27017` | `mongodb:27017` | `mongodb` |
 
 ## PostgreSQL 库（27 个）
 
@@ -71,8 +71,8 @@ yudao
 
 - 新项目**优先复用**上述实例，不新起数据库容器。
 - compose 内连**容器名**，不写宿主 IP。
-- Redis 按**库号**隔离业务（不同项目用不同 db）。
-- 数据库镜像**锁小版本**，禁 `latest`（见 `RULES-05`）。
+- Redis 按**库号**隔离业务。
+- 数据库镜像**锁小版本**，禁 `latest`。
 
 ---
 

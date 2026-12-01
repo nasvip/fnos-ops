@@ -1,355 +1,314 @@
 [
  {
-  "name": "ydisks-xianyu-helper",
-  "image": "ghcr.io/christ9038/ydisks-xianyu-helper:latest",
-  "status": "Up 13 hours (healthy)",
-  "host_ports": [
-   "59188"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "TickFlow-Stock-Panel",
-  "image": "ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest",
-  "status": "Up 19 hours",
-  "host_ports": [
-   "3018"
-  ],
-  "dir_exists": true
+  "name": "1Panel-redis-cli-tools",
+  "image": "redis:7.2.4",
+  "status": "Up",
+  "host_ports": []
  },
  {
   "name": "AiGoofishMonitor",
   "image": "ai-goofish:2.5-frozen",
-  "status": "Up 24 hours",
+  "status": "Up",
   "host_ports": [
-   "18721"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "mariadb",
-  "image": "mariadb:latest",
-  "status": "Up 2 days (healthy)",
-  "host_ports": [
-   "3306"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "RustFS",
-  "image": "rustfs/rustfs:latest",
-  "status": "Up 4 days",
-  "host_ports": [
-   "9000"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "sun-panel",
-  "image": "hslr/sun-panel:latest",
-  "status": "Up 4 hours",
-  "host_ports": [
-   "3222"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "sublinkpro",
-  "image": "zerodeng/sublink-pro:latest",
-  "status": "Up 5 days (healthy)",
-  "host_ports": [
-   "32112"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "hindsight",
-  "image": "ghcr.nju.edu.cn/vectorize-io/hindsight:latest",
-  "status": "Up 4 days",
-  "host_ports": [
-   "38888",
-   "39999"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "siyuan",
-  "image": "b3log/siyuan:latest",
-  "status": "Up 6 days",
-  "host_ports": [
-   "6806"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "redis2",
-  "image": "redis:latest",
-  "status": "Up 6 days (healthy)",
-  "host_ports": [
-   "6379"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "cloudflare-tunnel",
-  "image": "cloudflare/cloudflared:latest",
-  "status": "Up 7 days",
-  "host_ports": [],
-  "dir_exists": true
- },
- {
-  "name": "DS-Bot",
-  "image": "ghcr.nju.edu.cn/fei2411/ds-bot:latest",
-  "status": "Up 8 days",
-  "host_ports": [
-   "13080"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "dnsmgr-web",
-  "image": "netcccyun/dnsmgr:latest",
-  "status": "Up 9 days (healthy)",
-  "host_ports": [
-   "8081"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "trendradar",
-  "image": "wantcat/trendradar:latest",
-  "status": "Up 9 days",
-  "host_ports": [
-   "9588"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "trendradar-mcp",
-  "image": "wantcat/trendradar-mcp:latest",
-  "status": "Up 9 days",
-  "host_ports": [
-   "9589"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "gitea",
-  "image": "gitea/gitea:latest",
-  "status": "Up 10 days",
-  "host_ports": [
-   "3332",
-   "3333"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "cookiecloud",
-  "image": "easychen/cookiecloud:latest",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [
-   "6869"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "tavily-hikari",
-  "image": "ghcr.1ms.run/ivanli-cn/tavily-hikari:latest",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [
-   "8787"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "SubWeb",
-  "image": "careywong/subweb:latest",
-  "status": "Up 10 days",
-  "host_ports": [
-   "8091"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "gitea-actions-runner",
-  "image": "gitea/act_runner:latest",
-  "status": "Up 10 days",
-  "host_ports": [],
-  "dir_exists": true
- },
- {
-  "name": "Tradis",
-  "image": "coracoo/tradis:latest",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [],
-  "dir_exists": true
- },
- {
-  "name": "mem0-dashboard",
-  "image": "mem0-dashboard:0.1.0",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [
-   "18080"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "mem0-api",
-  "image": "mem0-api:2.2.1",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [
-   "8889"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "InfiniteCanvas",
-  "image": "ghcr.io/tigerowo/infinite-canvas:latest",
-  "status": "Up 10 days",
-  "host_ports": [
-   "64321"
-  ],
-  "dir_exists": true
+   18721
+  ]
  },
  {
   "name": "ChanWorkstation",
   "image": "chan-structure-workstation:local",
-  "status": "Up 10 days (healthy)",
+  "status": "Up (healthy)",
   "host_ports": [
-   "8931"
-  ],
-  "dir_exists": true
+   8931
+  ]
  },
  {
-  "name": "zashboard",
-  "image": "ghcr.nju.edu.cn/zephyruso/zashboard:latest",
-  "status": "Up 10 days",
-  "host_ports": [
-   "8118"
-  ],
-  "dir_exists": true
+  "name": "cloudflare-tunnel",
+  "image": "cloudflare/cloudflared:latest",
+  "status": "Up",
+  "host_ports": []
  },
  {
-  "name": "qinglong",
-  "image": "whyour/qinglong:latest",
-  "status": "Up 10 days (healthy)",
+  "name": "cookiecloud",
+  "image": "easychen/cookiecloud:latest",
+  "status": "Up (healthy)",
   "host_ports": [
-   "5700"
-  ],
-  "dir_exists": true
- },
- {
-  "name": "postgres",
-  "image": "supabase/postgres:17.11.0.007",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [
-   "55432"
-  ],
-  "dir_exists": false
+   6869
+  ]
  },
  {
   "name": "DeepSeek-Bot",
   "image": "2081f7da5663",
-  "status": "Exited (0) 5 weeks ago",
-  "host_ports": [],
-  "dir_exists": true
+  "status": "Exited (0)",
+  "host_ports": []
  },
  {
-  "name": "mongodb",
-  "image": "mongo:8.2",
-  "status": "Up 10 days",
+  "name": "dnsmgr-web",
+  "image": "netcccyun/dnsmgr:latest",
+  "status": "Up (healthy)",
   "host_ports": [
-   "27017"
-  ],
-  "dir_exists": true
+   8081
+  ]
  },
  {
-  "name": "MagicResume",
-  "image": "magic-resume:latest",
-  "status": "Up 10 days",
+  "name": "DS-Bot",
+  "image": "ghcr.nju.edu.cn/fei2411/ds-bot:latest",
+  "status": "Up",
   "host_ports": [
-   "23800"
-  ],
-  "dir_exists": true
+   13080
+  ]
  },
  {
-  "name": "panwatch",
-  "image": "sunxiao0721/panwatch:latest",
-  "status": "Exited (0) 2 months ago",
-  "host_ports": [],
-  "dir_exists": true
+  "name": "gitea",
+  "image": "gitea/gitea:latest",
+  "status": "Up",
+  "host_ports": [
+   3332,
+   3333
+  ]
+ },
+ {
+  "name": "gitea-actions-runner",
+  "image": "gitea/act_runner:latest",
+  "status": "Up",
+  "host_ports": []
  },
  {
   "name": "Halo",
   "image": "registry.fit2cloud.com/halo/halo-pro:2.26",
-  "status": "Up 10 days (healthy)",
+  "status": "Up (healthy)",
   "host_ports": [
-   "8090"
-  ],
-  "dir_exists": true
+   8090
+  ]
  },
  {
-  "name": "openresty",
-  "image": "1panel/openresty:1.31.1.1-2-4-noble",
-  "status": "Up 10 days",
-  "host_ports": [],
-  "dir_exists": false
- },
- {
-  "name": "practical_lehmann",
-  "image": "deepracticexs/promptx:latest",
-  "status": "Exited (0) 3 months ago",
-  "host_ports": [],
-  "dir_exists": false
- },
- {
-  "name": "proxy-checker",
-  "image": "proxy-checker-proxy-checker",
-  "status": "Up 10 days",
+  "name": "hindsight",
+  "image": "ghcr.nju.edu.cn/vectorize-io/hindsight:latest",
+  "status": "Up",
   "host_ports": [
-   "8888"
-  ],
-  "dir_exists": true
+   38888,
+   39999
+  ]
+ },
+ {
+  "name": "InfiniteCanvas",
+  "image": "ghcr.io/tigerowo/infinite-canvas:latest",
+  "status": "Up",
+  "host_ports": [
+   64321
+  ]
  },
  {
   "name": "insprira",
   "image": "ghcr.io/coracoo/insprira:latest",
-  "status": "Up 10 days",
+  "status": "Up",
   "host_ports": [
-   "8899"
-  ],
-  "dir_exists": true
+   8899
+  ]
  },
  {
-  "name": "Sub2Converter",
-  "image": "tindy2013/subconverter:latest",
-  "status": "Up 10 days",
+  "name": "MagicResume",
+  "image": "magic-resume:latest",
+  "status": "Up",
   "host_ports": [
-   "25500"
-  ],
-  "dir_exists": false
+   23800
+  ]
+ },
+ {
+  "name": "mariadb",
+  "image": "mariadb:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   3306
+  ]
+ },
+ {
+  "name": "mem0-api",
+  "image": "mem0-api:2.2.1",
+  "status": "Up (healthy)",
+  "host_ports": [
+   8889
+  ]
+ },
+ {
+  "name": "mem0-dashboard",
+  "image": "mem0-dashboard:0.1.0",
+  "status": "Up (healthy)",
+  "host_ports": [
+   18080
+  ]
  },
  {
   "name": "mongo-express",
   "image": "mongo-express:latest",
-  "status": "Up 10 days",
+  "status": "Up",
   "host_ports": [
-   "27018"
-  ],
-  "dir_exists": false
+   27018
+  ]
  },
  {
-  "name": "1Panel-redis-cli-tools",
-  "image": "redis:7.2.4",
-  "status": "Up 10 days",
-  "host_ports": [],
-  "dir_exists": true
+  "name": "mongodb",
+  "image": "mongo:8.2",
+  "status": "Up",
+  "host_ports": [
+   27017
+  ]
+ },
+ {
+  "name": "openresty",
+  "image": "1panel/openresty:1.31.1.1-2-4-noble",
+  "status": "Up",
+  "host_ports": []
+ },
+ {
+  "name": "panwatch",
+  "image": "sunxiao0721/panwatch:latest",
+  "status": "Exited (0)",
+  "host_ports": []
+ },
+ {
+  "name": "postgres",
+  "image": "supabase/postgres:17.11.0.007",
+  "status": "Up (healthy)",
+  "host_ports": [
+   55432
+  ]
+ },
+ {
+  "name": "practical_lehmann",
+  "image": "deepracticexs/promptx:latest",
+  "status": "Exited (0)",
+  "host_ports": []
+ },
+ {
+  "name": "proxy-checker",
+  "image": "proxy-checker-proxy-checker",
+  "status": "Up",
+  "host_ports": [
+   8888
+  ]
+ },
+ {
+  "name": "qinglong",
+  "image": "whyour/qinglong:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   5700
+  ]
+ },
+ {
+  "name": "redis2",
+  "image": "redis:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   6379
+  ]
+ },
+ {
+  "name": "RustFS",
+  "image": "rustfs/rustfs:latest",
+  "status": "Up",
+  "host_ports": [
+   9000
+  ]
+ },
+ {
+  "name": "siyuan",
+  "image": "b3log/siyuan:latest",
+  "status": "Up",
+  "host_ports": [
+   6806
+  ]
+ },
+ {
+  "name": "Sub2Converter",
+  "image": "tindy2013/subconverter:latest",
+  "status": "Up",
+  "host_ports": [
+   25500
+  ]
+ },
+ {
+  "name": "sublinkpro",
+  "image": "zerodeng/sublink-pro:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   32112
+  ]
+ },
+ {
+  "name": "SubWeb",
+  "image": "careywong/subweb:latest",
+  "status": "Up",
+  "host_ports": [
+   8091
+  ]
+ },
+ {
+  "name": "sun-panel",
+  "image": "hslr/sun-panel:latest",
+  "status": "Up",
+  "host_ports": [
+   3222
+  ]
+ },
+ {
+  "name": "tavily-hikari",
+  "image": "ghcr.1ms.run/ivanli-cn/tavily-hikari:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   8787
+  ]
+ },
+ {
+  "name": "TickFlow-Stock-Panel",
+  "image": "ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest",
+  "status": "Up",
+  "host_ports": [
+   3018
+  ]
+ },
+ {
+  "name": "Tradis",
+  "image": "coracoo/tradis:latest",
+  "status": "Up (healthy)",
+  "host_ports": []
+ },
+ {
+  "name": "trendradar",
+  "image": "wantcat/trendradar:latest",
+  "status": "Up",
+  "host_ports": [
+   9588
+  ]
+ },
+ {
+  "name": "trendradar-mcp",
+  "image": "wantcat/trendradar-mcp:latest",
+  "status": "Up",
+  "host_ports": [
+   9589
+  ]
  },
  {
   "name": "watchtower",
   "image": "containrrr/watchtower",
-  "status": "Up 10 days (healthy)",
-  "host_ports": [],
-  "dir_exists": false
+  "status": "Up (healthy)",
+  "host_ports": []
+ },
+ {
+  "name": "ydisks-xianyu-helper",
+  "image": "ghcr.io/christ9038/ydisks-xianyu-helper:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   59188
+  ]
+ },
+ {
+  "name": "zashboard",
+  "image": "ghcr.nju.edu.cn/zephyruso/zashboard:latest",
+  "status": "Up",
+  "host_ports": [
+   8118
+  ]
  }
 ]

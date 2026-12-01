@@ -65,7 +65,7 @@
 | 容器 | 41 个（38 运行中），统一接入 `fnos-network` 外部网络 |
 | 监听端口 | 119 个（含容器映射与宿主服务） |
 | 数据库 | 共享 PostgreSQL（26 库）、MariaDB（22 库）、Redis、MongoDB 8.2 |
-| 代理网关 | `smbox` @ `10.0.0.11`（仅运维配置/分流，禁改二进制） |
+| 代理网关 | `10.0.0.10`（OpenWrt + open-box，透明代理）— 原 smbox `10.0.0.11` 已于 2026-12-01 下线 |
 | 管家 | 小牛 / Hermes Agent，root 权限，接飞书 |
 
 明细见 `inventory/`。
