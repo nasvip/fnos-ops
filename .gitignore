@@ -1,0 +1,23 @@
+# 凭据类：绝不入库（RULES-04 §2）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+.netrc
+
+# 本地临时与备份
+*.bak
+*.bak.*
+*.orig
+*.tar.gz
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
