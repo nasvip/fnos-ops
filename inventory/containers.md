@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-02 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-03 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 42 |
-| 运行中 | 38 |
+| 容器总数 | 43 |
+| 运行中 | 39 |
 | 已停止 | 4 |
 
 ## 明细
@@ -18,6 +18,7 @@
 |---|---|---|---|
 | `1Panel-redis-cli-tools` | `redis:7.2.4` | Up | — |
 | `AiGoofishMonitor` | `ai-goofish:2.5-frozen` | Up | 18721 |
+| `AstrLink` | `calciumion/astrlink:latest` | Up (healthy) | 18777 |
 | `ChanWorkstation` | `chan-structure-workstation:local` | Up (healthy) | 8931 |
 | `cloudflare-tunnel` | `cloudflare/cloudflared:latest` | Up | — |
 | `cookiecloud` | `easychen/cookiecloud:latest` | Up (healthy) | 6869 |
@@ -61,4 +62,4 @@
 
 ---
 
-最后更新：2026-12-02（脚本生成）
+最后更新：2026-12-03（脚本生成）
