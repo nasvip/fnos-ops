@@ -2,15 +2,15 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-03 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-04 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
 | 容器总数 | 43 |
-| 运行中 | 39 |
-| 已停止 | 4 |
+| 运行中 | 38 |
+| 已停止 | 5 |
 
 ## 明细
 
@@ -51,7 +51,7 @@
 | `sublinkpro` | `zerodeng/sublink-pro:latest` | Up (healthy) | 32112 |
 | `SubWeb` | `careywong/subweb:latest` | Up | 8091 |
 | `sun-panel` | `hslr/sun-panel:latest` | Up | 3222 |
-| `tavily-hikari` | `ghcr.1ms.run/ivanli-cn/tavily-hikari:latest` | Up (healthy) | 8787 |
+| `tavily-hikari` | `ghcr.1ms.run/ivanli-cn/tavily-hikari:latest` | Restarting (1) | — |
 | `TickFlow-Stock-Panel` | `ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest` | Up | 3018 |
 | `Tradis` | `coracoo/tradis:latest` | Up (healthy) | — |
 | `trendradar` | `wantcat/trendradar:latest` | Up | 9588 |
@@ -62,4 +62,4 @@
 
 ---
 
-最后更新：2026-12-03（脚本生成）
+最后更新：2026-12-04（脚本生成）

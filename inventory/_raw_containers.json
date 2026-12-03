@@ -268,10 +268,8 @@
  {
   "name": "tavily-hikari",
   "image": "ghcr.1ms.run/ivanli-cn/tavily-hikari:latest",
-  "status": "Up (healthy)",
-  "host_ports": [
-   8787
-  ]
+  "status": "Restarting (1)",
+  "host_ports": []
  },
  {
   "name": "TickFlow-Stock-Panel",
