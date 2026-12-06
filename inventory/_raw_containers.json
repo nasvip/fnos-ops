@@ -266,12 +266,6 @@
   ]
  },
  {
-  "name": "tavily-hikari",
-  "image": "ghcr.1ms.run/ivanli-cn/tavily-hikari:latest",
-  "status": "Restarting (1)",
-  "host_ports": []
- },
- {
   "name": "TickFlow-Stock-Panel",
   "image": "ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest",
   "status": "Up",
