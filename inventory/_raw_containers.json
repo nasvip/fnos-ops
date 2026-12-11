@@ -16,10 +16,8 @@
  {
   "name": "AstrLink",
   "image": "calciumion/astrlink:latest",
-  "status": "Up (healthy)",
-  "host_ports": [
-   18777
-  ]
+  "status": "Exited (0)",
+  "host_ports": []
  },
  {
   "name": "ChanWorkstation",
@@ -34,6 +32,14 @@
   "image": "cloudflare/cloudflared:latest",
   "status": "Up",
   "host_ports": []
+ },
+ {
+  "name": "Coding2API",
+  "image": "ghcr.io/robbsluo/coding2api:v0.17.0",
+  "status": "Up (healthy)",
+  "host_ports": [
+   23118
+  ]
  },
  {
   "name": "cookiecloud",
@@ -175,9 +181,11 @@
  },
  {
   "name": "panwatch",
-  "image": "sunxiao0721/panwatch:latest",
-  "status": "Exited (0)",
-  "host_ports": []
+  "image": "sunxiao0721/panwatch:0.24.4",
+  "status": "Up (healthy)",
+  "host_ports": [
+   8126
+  ]
  },
  {
   "name": "postgres",

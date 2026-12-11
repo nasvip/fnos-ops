@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-11 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-12 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 42 |
-| 运行中 | 38 |
+| 容器总数 | 43 |
+| 运行中 | 39 |
 | 已停止 | 4 |
 
 ## 明细
@@ -18,9 +18,10 @@
 |---|---|---|---|
 | `1Panel-redis-cli-tools` | `redis:7.2.4` | Up | — |
 | `AiGoofishMonitor` | `ai-goofish:2.5-frozen` | Up | 18721 |
-| `AstrLink` | `calciumion/astrlink:latest` | Up (healthy) | 18777 |
+| `AstrLink` | `calciumion/astrlink:latest` | Exited (0) | — |
 | `ChanWorkstation` | `chan-structure-workstation:local` | Up (healthy) | 8931 |
 | `cloudflare-tunnel` | `cloudflare/cloudflared:latest` | Up | — |
+| `Coding2API` | `ghcr.io/robbsluo/coding2api:v0.17.0` | Up (healthy) | 23118 |
 | `cookiecloud` | `easychen/cookiecloud:latest` | Up (healthy) | 6869 |
 | `DeepSeek-Bot` | `2081f7da5663` | Exited (0) | — |
 | `dnsmgr-web` | `netcccyun/dnsmgr:latest` | Up (healthy) | 8081 |
@@ -39,7 +40,7 @@
 | `mongo-express` | `mongo-express:latest` | Up | 27018 |
 | `mongodb` | `mongo:8.2` | Up | 27017 |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
-| `panwatch` | `sunxiao0721/panwatch:latest` | Exited (0) | — |
+| `panwatch` | `sunxiao0721/panwatch:0.24.4` | Up (healthy) | 8126 |
 | `postgres` | `supabase/postgres:17.11.0.007` | Up (healthy) | 55432 |
 | `practical_lehmann` | `deepracticexs/promptx:latest` | Exited (0) | — |
 | `proxy-checker` | `proxy-checker-proxy-checker` | Up | 8888 |
@@ -61,4 +62,4 @@
 
 ---
 
-最后更新：2026-12-11（脚本生成）
+最后更新：2026-12-12（脚本生成）
