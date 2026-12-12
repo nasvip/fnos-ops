@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-12 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-13 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 43 |
-| 运行中 | 39 |
+| 容器总数 | 42 |
+| 运行中 | 38 |
 | 已停止 | 4 |
 
 ## 明细
@@ -18,10 +18,8 @@
 |---|---|---|---|
 | `1Panel-redis-cli-tools` | `redis:7.2.4` | Up | — |
 | `AiGoofishMonitor` | `ai-goofish:2.5-frozen` | Up | 18721 |
-| `AstrLink` | `calciumion/astrlink:latest` | Exited (0) | — |
 | `ChanWorkstation` | `chan-structure-workstation:local` | Up (healthy) | 8931 |
 | `cloudflare-tunnel` | `cloudflare/cloudflared:latest` | Up | — |
-| `Coding2API` | `ghcr.io/robbsluo/coding2api:v0.17.0` | Up (healthy) | 23118 |
 | `cookiecloud` | `easychen/cookiecloud:latest` | Up (healthy) | 6869 |
 | `DeepSeek-Bot` | `2081f7da5663` | Exited (0) | — |
 | `dnsmgr-web` | `netcccyun/dnsmgr:latest` | Up (healthy) | 8081 |
@@ -52,14 +50,15 @@
 | `sublinkpro` | `zerodeng/sublink-pro:latest` | Up (healthy) | 32112 |
 | `SubWeb` | `careywong/subweb:latest` | Up | 8091 |
 | `sun-panel` | `hslr/sun-panel:latest` | Up | 3222 |
-| `TickFlow-Stock-Panel` | `ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest` | Up | 3018 |
+| `TickFlow-Stock-Panel` | `ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest` | Restarting (1) | — |
 | `Tradis` | `coracoo/tradis:latest` | Up (healthy) | — |
 | `trendradar` | `wantcat/trendradar:latest` | Up | 9588 |
 | `trendradar-mcp` | `wantcat/trendradar-mcp:latest` | Up | 9589 |
 | `watchtower` | `containrrr/watchtower` | Up (healthy) | — |
+| `yanai` | `huaiyuechusan/yanai:latest` | Up | — |
 | `ydisks-xianyu-helper` | `ghcr.io/christ9038/ydisks-xianyu-helper:latest` | Up (healthy) | 59188 |
 | `zashboard` | `ghcr.nju.edu.cn/zephyruso/zashboard:latest` | Up | 8118 |
 
 ---
 
-最后更新：2026-12-12（脚本生成）
+最后更新：2026-12-13（脚本生成）
