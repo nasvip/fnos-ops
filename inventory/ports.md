@@ -1,7 +1,7 @@
 # 台账 · 端口登记表
 
 > 编号：`INVENTORY-02` · **分配新端口前必查本表 + `ss -tln`**，占用后登记于此
-> 生成时间：2026-12-14 06:00
+> 生成时间：2026-12-15 06:00
 
 ## 禁用段（不得直接对外暴露）
 
@@ -26,14 +26,12 @@
 | 8118 | `zashboard` |
 | 8126 | `panwatch` |
 | 8888 | `proxy-checker` |
-| 8889 | `mem0-api` |
 | 8899 | `insprira` |
 | 8931 | `ChanWorkstation` |
 | 9000 | `RustFS` |
 | 9588 | `trendradar` |
 | 9589 | `trendradar-mcp` |
 | 13080 | `DS-Bot` |
-| 18080 | `mem0-dashboard` |
 | 18721 | `AiGoofishMonitor` |
 | 23800 | `MagicResume` |
 | 25500 | `Sub2Converter` |
@@ -61,4 +59,4 @@
 
 ---
 
-最后更新：2026-12-14（脚本生成）
+最后更新：2026-12-15（脚本生成）

@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-14 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-15 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 42 |
-| 运行中 | 39 |
+| 容器总数 | 40 |
+| 运行中 | 37 |
 | 已停止 | 3 |
 
 ## 明细
@@ -33,8 +33,6 @@
 | `insprira` | `ghcr.io/coracoo/insprira:latest` | Up | 8899 |
 | `MagicResume` | `magic-resume:latest` | Up | 23800 |
 | `mariadb` | `mariadb:latest` | Up (healthy) | 3306 |
-| `mem0-api` | `mem0-api:2.2.1` | Up (healthy) | 8889 |
-| `mem0-dashboard` | `mem0-dashboard:0.1.0` | Up (healthy) | 18080 |
 | `mongo-express` | `mongo-express:latest` | Up | 27018 |
 | `mongodb` | `mongo:8.2` | Up | 27017 |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
@@ -61,4 +59,4 @@
 
 ---
 
-最后更新：2026-12-14（脚本生成）
+最后更新：2026-12-15（脚本生成）

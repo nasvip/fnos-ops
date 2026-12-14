@@ -128,22 +128,6 @@
   ]
  },
  {
-  "name": "mem0-api",
-  "image": "mem0-api:2.2.1",
-  "status": "Up (healthy)",
-  "host_ports": [
-   8889
-  ]
- },
- {
-  "name": "mem0-dashboard",
-  "image": "mem0-dashboard:0.1.0",
-  "status": "Up (healthy)",
-  "host_ports": [
-   18080
-  ]
- },
- {
   "name": "mongo-express",
   "image": "mongo-express:latest",
   "status": "Up",
