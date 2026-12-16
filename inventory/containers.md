@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-16 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-17 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 40 |
-| 运行中 | 37 |
+| 容器总数 | 42 |
+| 运行中 | 39 |
 | 已停止 | 3 |
 
 ## 明细
@@ -31,6 +31,8 @@
 | `hindsight` | `ghcr.nju.edu.cn/vectorize-io/hindsight:latest` | Up | 38888, 39999 |
 | `InfiniteCanvas` | `ghcr.io/tigerowo/infinite-canvas:latest` | Up | 64321 |
 | `insprira` | `ghcr.io/coracoo/insprira:latest` | Up | 8899 |
+| `Komari` | `ghcr.io/komari-monitor/komari:latest` | Up | 25774 |
+| `komari-agent` | `ghcr.io/komari-monitor/komari-agent:latest` | Up | — |
 | `MagicResume` | `magic-resume:latest` | Up | 23800 |
 | `mariadb` | `mariadb:latest` | Up (healthy) | 3306 |
 | `mongo-express` | `mongo-express:latest` | Up | 27018 |
@@ -59,4 +61,4 @@
 
 ---
 
-最后更新：2026-12-16（脚本生成）
+最后更新：2026-12-17（脚本生成）

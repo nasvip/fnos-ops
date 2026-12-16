@@ -112,6 +112,20 @@
   ]
  },
  {
+  "name": "Komari",
+  "image": "ghcr.io/komari-monitor/komari:latest",
+  "status": "Up",
+  "host_ports": [
+   25774
+  ]
+ },
+ {
+  "name": "komari-agent",
+  "image": "ghcr.io/komari-monitor/komari-agent:latest",
+  "status": "Up",
+  "host_ports": []
+ },
+ {
   "name": "MagicResume",
   "image": "magic-resume:latest",
   "status": "Up",
