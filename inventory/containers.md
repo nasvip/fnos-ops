@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-21 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-22 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 42 |
-| 运行中 | 39 |
+| 容器总数 | 44 |
+| 运行中 | 41 |
 | 已停止 | 3 |
 
 ## 明细
@@ -37,6 +37,8 @@
 | `mariadb` | `mariadb:latest` | Up (healthy) | 3306 |
 | `mongo-express` | `mongo-express:latest` | Up | 27018 |
 | `mongodb` | `mongo:8.2` | Up | 27017 |
+| `OpenMausBot` | `ghcr.io/milind-soni/openmausbot:latest` | Up (healthy) | — |
+| `OpenMausBot-Caddy` | `caddy:2` | Up | 18799 |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
 | `panwatch` | `sunxiao0721/panwatch:0.24.4` | Up (healthy) | 8126 |
 | `postgres` | `supabase/postgres:17.11.0.007` | Up (healthy) | 55432 |
@@ -61,4 +63,4 @@
 
 ---
 
-最后更新：2026-12-21（脚本生成）
+最后更新：2026-12-22（脚本生成）
