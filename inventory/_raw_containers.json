@@ -286,22 +286,6 @@
   "host_ports": []
  },
  {
-  "name": "trendradar",
-  "image": "wantcat/trendradar:latest",
-  "status": "Up",
-  "host_ports": [
-   9588
-  ]
- },
- {
-  "name": "trendradar-mcp",
-  "image": "wantcat/trendradar-mcp:latest",
-  "status": "Up",
-  "host_ports": [
-   9589
-  ]
- },
- {
   "name": "watchtower",
   "image": "containrrr/watchtower",
   "status": "Up (healthy)",
