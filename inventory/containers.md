@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-23 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-24 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 42 |
-| 运行中 | 39 |
+| 容器总数 | 45 |
+| 运行中 | 42 |
 | 已停止 | 3 |
 
 ## 明细
@@ -18,6 +18,7 @@
 |---|---|---|---|
 | `1Panel-redis-cli-tools` | `redis:7.2.4` | Up | — |
 | `AiGoofishMonitor` | `ai-goofish:2.5-frozen` | Up | 18721 |
+| `AstrBot` | `soulter/astrbot:latest` | Up | 16185, 16199 |
 | `ChanWorkstation` | `chan-structure-workstation:local` | Up (healthy) | 8931 |
 | `cloudflare-tunnel` | `cloudflare/cloudflared:latest` | Up | — |
 | `cookiecloud` | `easychen/cookiecloud:latest` | Up (healthy) | 6869 |
@@ -37,6 +38,8 @@
 | `mariadb` | `mariadb:latest` | Up (healthy) | 3306 |
 | `mongo-express` | `mongo-express:latest` | Up | 27018 |
 | `mongodb` | `mongo:8.2` | Up | 27017 |
+| `Nitter` | `mv12star/shitter:latest` | Up | — |
+| `Nitter-Redis` | `redis:alpine` | Up | — |
 | `OpenMausBot` | `ghcr.io/milind-soni/openmausbot:latest` | Up (healthy) | — |
 | `OpenMausBot-Caddy` | `caddy:2` | Up | 18799 |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
@@ -61,4 +64,4 @@
 
 ---
 
-最后更新：2026-12-23（脚本生成）
+最后更新：2026-12-24（脚本生成）

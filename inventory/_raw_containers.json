@@ -14,6 +14,15 @@
   ]
  },
  {
+  "name": "AstrBot",
+  "image": "soulter/astrbot:latest",
+  "status": "Up",
+  "host_ports": [
+   16185,
+   16199
+  ]
+ },
+ {
   "name": "ChanWorkstation",
   "image": "chan-structure-workstation:local",
   "status": "Up (healthy)",
@@ -156,6 +165,18 @@
   "host_ports": [
    27017
   ]
+ },
+ {
+  "name": "Nitter",
+  "image": "mv12star/shitter:latest",
+  "status": "Up",
+  "host_ports": []
+ },
+ {
+  "name": "Nitter-Redis",
+  "image": "redis:alpine",
+  "status": "Up",
+  "host_ports": []
  },
  {
   "name": "OpenMausBot",
