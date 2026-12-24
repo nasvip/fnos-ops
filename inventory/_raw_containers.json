@@ -301,12 +301,6 @@
   ]
  },
  {
-  "name": "Tradis",
-  "image": "coracoo/tradis:latest",
-  "status": "Up (healthy)",
-  "host_ports": []
- },
- {
   "name": "watchtower",
   "image": "containrrr/watchtower",
   "status": "Up (healthy)",

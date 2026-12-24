@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-24 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-25 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 45 |
-| 运行中 | 42 |
+| 容器总数 | 44 |
+| 运行中 | 41 |
 | 已停止 | 3 |
 
 ## 明细
@@ -56,7 +56,6 @@
 | `SubWeb` | `careywong/subweb:latest` | Up | 8091 |
 | `sun-panel` | `hslr/sun-panel:latest` | Up | 3222 |
 | `TickFlow-Stock-Panel` | `ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest` | Up | 3018 |
-| `Tradis` | `coracoo/tradis:latest` | Up (healthy) | — |
 | `watchtower` | `containrrr/watchtower` | Up (healthy) | — |
 | `yanai` | `huaiyuechusan/yanai:latest` | Up | — |
 | `ydisks-xianyu-helper` | `ghcr.io/christ9038/ydisks-xianyu-helper:latest` | Up (healthy) | 59188 |
@@ -64,4 +63,4 @@
 
 ---
 
-最后更新：2026-12-24（脚本生成）
+最后更新：2026-12-25（脚本生成）
