@@ -293,6 +293,14 @@
   ]
  },
  {
+  "name": "SyslogReceiver",
+  "image": "python:3.12-alpine",
+  "status": "Up",
+  "host_ports": [
+   1514
+  ]
+ },
+ {
   "name": "TickFlow-Stock-Panel",
   "image": "ghcr.nju.edu.cn/shy3130/tick-stock-panel:latest",
   "status": "Up",
