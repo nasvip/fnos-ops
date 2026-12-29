@@ -200,7 +200,7 @@
  },
  {
   "name": "panwatch",
-  "image": "sunxiao0721/panwatch:0.24.4",
+  "image": "sunxiao0721/panwatch:latest",
   "status": "Up (healthy)",
   "host_ports": [
    8126
@@ -261,19 +261,25 @@
   ]
  },
  {
+  "name": "stock-analyzer",
+  "image": "ghcr.io/zhulinsen/daily_stock_analysis:latest",
+  "status": "Up (healthy)",
+  "host_ports": []
+ },
+ {
+  "name": "stock-server",
+  "image": "ghcr.io/zhulinsen/daily_stock_analysis:latest",
+  "status": "Up (healthy)",
+  "host_ports": [
+   9880
+  ]
+ },
+ {
   "name": "Sub2Converter",
   "image": "tindy2013/subconverter:latest",
   "status": "Up",
   "host_ports": [
    25500
-  ]
- },
- {
-  "name": "sublinkpro",
-  "image": "zerodeng/sublink-pro:latest",
-  "status": "Up (healthy)",
-  "host_ports": [
-   32112
   ]
  },
  {

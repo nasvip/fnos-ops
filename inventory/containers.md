@@ -2,14 +2,14 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-29 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-30 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
-| 容器总数 | 45 |
-| 运行中 | 42 |
+| 容器总数 | 46 |
+| 运行中 | 43 |
 | 已停止 | 3 |
 
 ## 明细
@@ -43,7 +43,7 @@
 | `OpenMausBot` | `ghcr.io/milind-soni/openmausbot:latest` | Up (healthy) | — |
 | `OpenMausBot-Caddy` | `caddy:2` | Up | 18799 |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
-| `panwatch` | `sunxiao0721/panwatch:0.24.4` | Up (healthy) | 8126 |
+| `panwatch` | `sunxiao0721/panwatch:latest` | Up (healthy) | 8126 |
 | `postgres` | `supabase/postgres:17.11.0.007` | Up (healthy) | 55432 |
 | `practical_lehmann` | `deepracticexs/promptx:latest` | Exited (0) | — |
 | `proxy-checker` | `proxy-checker-proxy-checker` | Up | 8888 |
@@ -51,8 +51,9 @@
 | `redis2` | `redis:latest` | Up (healthy) | 6379 |
 | `RustFS` | `rustfs/rustfs:latest` | Up | 9000 |
 | `siyuan` | `b3log/siyuan:latest` | Up | 6806 |
+| `stock-analyzer` | `ghcr.io/zhulinsen/daily_stock_analysis:latest` | Up (healthy) | — |
+| `stock-server` | `ghcr.io/zhulinsen/daily_stock_analysis:latest` | Up (healthy) | 9880 |
 | `Sub2Converter` | `tindy2013/subconverter:latest` | Up | 25500 |
-| `sublinkpro` | `zerodeng/sublink-pro:latest` | Up (healthy) | 32112 |
 | `SubWeb` | `careywong/subweb:latest` | Up | 8091 |
 | `sun-panel` | `hslr/sun-panel:latest` | Up | 3222 |
 | `SyslogReceiver` | `python:3.12-alpine` | Up | 1514 |
@@ -64,4 +65,4 @@
 
 ---
 
-最后更新：2026-12-29（脚本生成）
+最后更新：2026-12-30（脚本生成）
