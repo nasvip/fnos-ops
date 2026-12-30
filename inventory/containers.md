@@ -2,15 +2,15 @@
 
 
 > 编号：`INVENTORY-01` · **本文件由脚本从实机生成，禁止手写**
-> 生成时间：2026-12-30 06:00 · 宿主机：fnOS
+> 生成时间：2026-12-31 06:00 · 宿主机：fnOS
 
 ## 总览
 
 | 指标 | 值 |
 |---|---|
 | 容器总数 | 46 |
-| 运行中 | 43 |
-| 已停止 | 3 |
+| 运行中 | 41 |
+| 已停止 | 5 |
 
 ## 明细
 
@@ -40,8 +40,8 @@
 | `mongodb` | `mongo:8.2` | Up | 27017 |
 | `Nitter` | `mv12star/shitter:latest` | Up | — |
 | `Nitter-Redis` | `redis:alpine` | Up | — |
-| `OpenMausBot` | `ghcr.io/milind-soni/openmausbot:latest` | Up (healthy) | — |
-| `OpenMausBot-Caddy` | `caddy:2` | Up | 18799 |
+| `OpenMausBot` | `ghcr.io/milind-soni/openmausbot:latest` | Exited (0) | — |
+| `OpenMausBot-Caddy` | `caddy:2` | Exited (0) | — |
 | `openresty` | `1panel/openresty:1.31.1.1-2-4-noble` | Up | — |
 | `panwatch` | `sunxiao0721/panwatch:latest` | Up (healthy) | 8126 |
 | `postgres` | `supabase/postgres:17.11.0.007` | Up (healthy) | 55432 |
@@ -65,4 +65,4 @@
 
 ---
 
-最后更新：2026-12-30（脚本生成）
+最后更新：2026-12-31（脚本生成）

@@ -181,16 +181,14 @@
  {
   "name": "OpenMausBot",
   "image": "ghcr.io/milind-soni/openmausbot:latest",
-  "status": "Up (healthy)",
+  "status": "Exited (0)",
   "host_ports": []
  },
  {
   "name": "OpenMausBot-Caddy",
   "image": "caddy:2",
-  "status": "Up",
-  "host_ports": [
-   18799
-  ]
+  "status": "Exited (0)",
+  "host_ports": []
  },
  {
   "name": "openresty",
